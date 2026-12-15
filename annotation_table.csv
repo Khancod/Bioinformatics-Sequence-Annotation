@@ -1,0 +1,11 @@
+Accession_ID,Definition,Length,E_Value,Score,Identity_Percent,Align_Length
+CP079420,"gi|2642672138|gb|CP079420.1| Helicobacter pylori strain HpGP-LAT-017 chromosome,...",1682262,0.329115,51.0,82.0,50
+CP140453,gi|3005110653|gb|CP140453.1| Gongronemopsis tenacissima chromosome A7...,37633472,0.329115,51.0,96.43,28
+CP079392,"gi|2642627189|gb|CP079392.1| Helicobacter pylori strain HpGP-LIT-029 chromosome,...",1631464,0.329115,51.0,82.0,50
+CP140457,gi|3005110632|gb|CP140457.1| Gongronemopsis tenacissima chromosome B7...,38527658,0.329115,51.0,96.43,28
+CP078868,"gi|2642824826|gb|CP078868.1| Helicobacter pylori strain HpGP-IND-002 chromosome,...",1651221,0.329115,51.0,82.0,50
+CP078468,"gi|2642386468|gb|CP078468.1| Helicobacter pylori strain HpGP-NPL-003 chromosome,...",1692116,0.329115,51.0,82.0,50
+CP078891,"gi|2642861895|gb|CP078891.1| Helicobacter pylori strain HpGP-GRE-018 chromosome,...",1699843,0.329115,51.0,82.0,50
+OX638350,gi|2518551967|emb|OX638350.1| MAG: uncultured Acidimicrobiales bacterium isolate...,3592749,1.14873,49.0,90.62,32
+XM_019994737,gi|1133457584|ref|XM_019994737.1| PREDICTED: Amphimedon queenslandica uncharacte...,4469,1.14873,49.0,90.62,32
+XM_075845409,gi|3034605385|ref|XM_075845409.1| PREDICTED: Rhinoderma darwinii mesenchyme home...,1364,1.14873,48.0,88.89,36

@@ -1,0 +1,12 @@
+NCBI Sequence Search Results Summary
+====================================
+Query ID: S_cerevisiae_query_sequence
+Length: 63 letters
+Database: Nucleotide collection (nt)
+
+Top Hits Recorded:
+1. CP079420 (Helicobacter pylori strain HpGP-LAT-017) - E-value: 0.33, Identity: 82.00%
+2. CP140453 (Gongronemopsis tenacissima) - E-value: 0.33, Identity: 96.43%
+3. CP079392 (Helicobacter pylori strain HpGP-LAT-013) - E-value: 0.33, Identity: 82.00%
+4. CP140457 (Gongronemopsis tenacissima) - E-value: 0.33, Identity: 96.43%
+5. CP078868 (Helicobacter pylori strain HpGP-LAT-016) - E-value: 0.33, Identity: 82.00%
